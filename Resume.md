@@ -7,9 +7,9 @@ Adept at Building High-Performance Development Teams
 
 **Professional Experience:**
 
-_WAEPA
-Falls Church, VA_
-_IT DIRECTOR (2002 - 2016)_
+WAEPA
+Falls Church, VA
+IT DIRECTOR (2002 - 2016)
 
 Life insurance association of 42,000 members with over $9 billion in life insurance coverage
 Experienced Senior IT & Agile Project Manager with established track record of innovative and complex problem solving. Proven record for being adept at building cohesive and collaborative teams. Leading the members through the formal stages of development. Engaging presenter skilled at understanding the audience's needs, providing valuable tools for success that drive immediate results.
@@ -30,9 +30,9 @@ Experienced Senior IT & Agile Project Manager with established track record of i
 ❖ First Employee, in company’s seventy-year history, promoted to technical post, Systems Coordinator in 2002. Advancing again to IT Director, CIO, in 2004. 
 
 --------
-_Bisk Education
-Tampa, FL_
-_Professor, Agile and Scrum Project Management (2015 - 2016)_
+Bisk Education
+Tampa, FL
+Professor, Agile and Scrum Project Management (2015 - 2016)
 
 Produces nationally acclaimed multimedia and web-based study programs and educational products
 ❖ Presents and Prepares Online Video Lecture Series on Agile and Scrum Methodologies.
