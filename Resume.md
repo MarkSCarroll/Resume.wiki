@@ -14,19 +14,19 @@ _IT DIRECTOR (2002 - 2016)_
 Life insurance association of 42,000 members with over $9 billion in life insurance coverage
 Experienced Senior IT & Agile Project Manager with established track record of innovative and complex problem solving. Proven record for being adept at building cohesive and collaborative teams. Leading the members through the formal stages of development. Engaging presenter skilled at understanding the audience's needs, providing valuable tools for success that drive immediate results.
 
-❖ Value-driven IT manager with 14 years of experience as a project leader who interfaces with clients and company stakeholders to determine the most critical time-sensitive and urgent needs. 
-❖ Designs strategic solutions & develops targeted deliverables designed improving workflow while executing quality assured performance. 
-❖ Led enterprise-wide effort to encrypt 100% of all company data, data-at-rest along with data in transit, with advance firewall security and content filtering. 
-❖ Spearheaded a continuation of operations and disaster recovery plan to minimize downtime and increase restore time to under 24 hours, capable of managing over 48 terabytes. 
-❖ Established offsite backup using point-to-point connection to three alternate locations (Ashburn, VA, Chicago and San Jose). 
-❖ Managed eSign project. Contracted and led eOriginal solution initiative to enable digital signature. Realizing over a 90% net increase in new online membership and insurance applications. 
-❖ Arbitrated with corporate partner CIGNA, over $50 billion in assets, achieving highest HIPAA and PII compliance standards. 
-❖ Prepares and presents (PowerPoint and Keynote) directly to WAEPA Board of Directors. Created Annual Board Meeting using Scrivener, OmniGraffle 6, & iBooks Author to publish 300 plus page package with intro video, table of contents and glossary in iBook, ePub, & interactive PDF formats. 
+❖ Value-driven IT manager with 14 years of experience as a project leader who interfaces with clients and company stakeholders to determine the most critical time-sensitive and urgent needs.
+❖ Designs strategic solutions & develops targeted deliverables designed improving workflow while executing quality assured performance.
+❖ Led enterprise-wide effort to encrypt 100% of all company data, data-at-rest along with data in transit, with advance firewall security and content filtering.
+❖ Spearheaded a continuation of operations and disaster recovery plan to minimize downtime and increase restore time to under 24 hours, capable of managing over 48 terabytes.
+❖ Established offsite backup using point-to-point connection to three alternate locations (Ashburn, VA, Chicago and San Jose).
+❖ Managed eSign project. Contracted and led eOriginal solution initiative to enable digital signature. Realizing over a 90% net increase in new online membership and insurance applications.
+❖ Arbitrated with corporate partner CIGNA, over $50 billion in assets, achieving highest HIPAA and PII compliance standards.
+❖ Prepares and presents (PowerPoint and Keynote) directly to WAEPA Board of Directors. Created Annual Board Meeting using Scrivener, OmniGraffle 6, & iBooks Author to publish 300 plus page package with intro video, table of contents and glossary in iBook, ePub, & interactive PDF formats.
 ❖ Executed eWAEPA project. Converting a legacy flat-file back-office system into a modern, SQL, Data Warehouse and CRM program. Engineered creation of data dictionary and array reporting functions. 
-❖ Directed office move and IT systems build out (hardware, software and entire IT infrastructure) of new building construction in two yearlong, multimillion-dollar undertaking. 
-❖ Led marketing campaign leveraging Washington Metro Rail billboards with TV ads. Wrote ad copy with QR code creation and integration. 
-❖ Designed and developed EMC ApplicationXtender imaging system using SQL Server 2012, instituting a central database for confidential administration of 100% of all member records and new application management. 
-❖ Enhanced corporate website by integrating applications into secure PDF format and adding online premium comparison calculator app with life insurance needs calculator app. 
+❖ Directed office move and IT systems build out (hardware, software and entire IT infrastructure) of new building construction in two yearlong, multimillion-dollar undertaking.
+❖ Led marketing campaign leveraging Washington Metro Rail billboards with TV ads. Wrote ad copy with QR code creation and integration.
+❖ Designed and developed EMC ApplicationXtender imaging system using SQL Server 2012, instituting a central database for confidential administration of 100% of all member records and new application management.
+❖ Enhanced corporate website by integrating applications into secure PDF format and adding online premium comparison calculator app with life insurance needs calculator app.
 ❖ First Employee, in company’s seventy-year history, promoted to technical post, Systems Coordinator in 2002. Advancing again to IT Director, CIO, in 2004. 
 
 
