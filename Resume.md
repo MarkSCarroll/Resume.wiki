@@ -7,7 +7,8 @@ Adept at Building High-Performance Development Teams
 
 **Professional Experience:**
 
-_WAEPA									Falls Church, VA_
+_WAEPA
+Falls Church, VA_
 _IT DIRECTOR (2002 - 2016)_
 
 Life insurance association of 42,000 members with over $9 billion in life insurance coverage
@@ -29,7 +30,8 @@ Experienced Senior IT & Agile Project Manager with established track record of i
 ❖ First Employee, in company’s seventy-year history, promoted to technical post, Systems Coordinator in 2002. Advancing again to IT Director, CIO, in 2004. 
 
 --------
-_Bisk Education								Tampa, FL_
+_Bisk Education
+Tampa, FL_
 _Professor, Agile and Scrum Project Management (2015 - 2016)_
 
 Produces nationally acclaimed multimedia and web-based study programs and educational products
