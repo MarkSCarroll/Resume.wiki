@@ -5,7 +5,7 @@ Mobile: 703-973-4682 | Washington DC Metro Area
 Solutions Focused, ROI Driven Leader & Expert Agile Program Manager
 Adept at Building High-Performance Development Teams
 
-Professional Experience:
+****Professional Experience:****
 
 WAEPA									Falls Church, VA
 IT DIRECTOR (2002 - 2016)
@@ -37,7 +37,7 @@ Produces nationally acclaimed multimedia and web-based study programs and educat
 ❖ Lectured onsite at Bisk's owned 100,000-square-foot national headquarters situated on a 10-acre campus in Tampa, Florida Studio.
 ❖ Produced Class Content with Lecture, Weekly, Module, and Course Objectives as well as Assessment Questions.
 
-Educational Experience:
+**Educational Experience:**
 
 JAMES MADISON UNIVERSITY						Harrisonburg, VA
 Bachelor of Liberal Arts and Sciences/Liberal Studies			Class of 2002
