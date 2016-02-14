@@ -67,4 +67,5 @@ PMI Washington, DC Chapter (Member August 2011 – Present) pmiwdc.org
 Scrum Alliance (Member August 2011 – Present) scrumalliance.org
 
 **Additional Information:**
+
 Founded and performs in The Lodge, DC improv troupe I established in 2006, thelodgeimprov.com, Washington Improv Theatre teacher
