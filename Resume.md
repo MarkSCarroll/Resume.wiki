@@ -44,7 +44,6 @@ Produces nationally acclaimed multimedia and web-based study programs and educat
 **Educational and Certifications:**
 
 JAMES MADISON UNIVERSITY (Harrisonburg, VA)
-
 Bachelor of Liberal Arts (Class of 2002)
 
 * PMI’s PMP (Project Management Professional #1525328)
