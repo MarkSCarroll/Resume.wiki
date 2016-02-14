@@ -41,7 +41,7 @@ Produces nationally acclaimed multimedia and web-based study programs and educat
 ❖ Lectured onsite at Bisk's owned 100,000-square-foot national headquarters situated on a 10-acre campus in Tampa, Florida Studio.
 ❖ Produced Class Content with Lecture, Weekly, Module, and Course Objectives as well as Assessment Questions.
 
-**Educational Experience:**
+**Educational and Certifications:**
 
 JAMES MADISON UNIVERSITY
 
@@ -57,9 +57,14 @@ Scrum Alliance’s CSPO (Certified Scrum Product Owner #000208757) 	Earned 2012 
 Scrum Alliance’s CSD (Certified Scrum Developer #000208757) 		Earned 2015 - Expires 2017
 CompTIA’s Project+ (COMP001020450783)					Earned 2012 - Expires 2016
 
+**Technologies:**
+
 JIRA by Atlassian (with JIRA Agile, Confluence, & Bamboo), iBooks Author, OmniGraffle 6, Scrivener, WordPress,Evernote Business Expert, Aperture, Pixelmator, Final Cut Pro, Microsoft SQL Server, SharePoint, Active Directory, Exchange Server, Linux Administrator, OS X Server, Computer, Network, & VoIP Operations.
+
+**Organizations:**
 
 PMI Washington, DC Chapter (Member August 2011 – Present) pmiwdc.org
 Scrum Alliance (Member August 2011 – Present) scrumalliance.org
 
+**Additional Information:**
 Founded and performs in The Lodge, DC improv troupe I established in 2006, thelodgeimprov.com, Washington Improv Theatre teacher
