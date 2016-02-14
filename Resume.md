@@ -5,7 +5,7 @@ Mobile: 703-973-4682 | Washington DC Metro Area
 Solutions Focused, ROI Driven Leader & Expert Agile Program Manager
 Adept at Building High-Performance Development Teams
 
-****Professional Experience:****
+**Professional Experience:**
 
 WAEPA									Falls Church, VA
 IT DIRECTOR (2002 - 2016)
