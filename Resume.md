@@ -49,13 +49,13 @@ Harrisonburg, VA
 
 Bachelor of Liberal Arts and Sciences/Liberal Studies			Class of 2002
 
-PMI’s PMP (Project Management Professional #1525328) 			Earned 2012 - Expires 2018
-PMI-ACP (PMI - Agile Certified Practitioner #1620736) 			Earned 2013 - Expires 2016
-Scrum Alliance’s CSP (Certified Scrum Professional #000208757) 		Earned 2014 - Expires 2016
-Scrum Alliance’s CSM (Certified Scrum Master #000208757) 		Earned 2012 - Expires 2016
-Scrum Alliance’s CSPO (Certified Scrum Product Owner #000208757) 	Earned 2012 - Expires 2016
-Scrum Alliance’s CSD (Certified Scrum Developer #000208757) 		Earned 2015 - Expires 2017
-CompTIA’s Project+ (COMP001020450783)					Earned 2012 - Expires 2016
+PMI’s PMP (Project Management Professional #1525328)
+PMI-ACP (PMI - Agile Certified Practitioner #1620736)
+Scrum Alliance’s CSP (Certified Scrum Professional #000208757)
+Scrum Alliance’s CSM (Certified Scrum Master #000208757)
+Scrum Alliance’s CSPO (Certified Scrum Product Owner #000208757)
+Scrum Alliance’s CSD (Certified Scrum Developer #000208757)
+CompTIA’s Project+ (COMP001020450783)
 
 **Technologies:**
 
