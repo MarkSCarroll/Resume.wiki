@@ -1,69 +1,107 @@
-MARK S. CARROLL, PMP, PMI-ACP, CSM, CSP
-mark@mark-carroll.com | linkedin.com/in/carrollmark
-Mobile: 703-973-4682 | Washington DC Metro Area
+Mark S Carroll, SPC6, PMP, RTE6
 
-Solutions Focused, ROI Driven Leader & Expert Agile Program Manager
-Adept at Building High-Performance Development Teams
+Centreville, VA | [mark@mark-carroll.com](mailto:mark@mark-carroll.com) | 703-973-4682
+LinkedIn: CarrollMark | Substack.Mark-Carroll.com | CollaborateBetter.us
 
-**Professional Experience:**
+---
 
-_WAEPA (Falls Church, VA)_
+About Me
 
-_IT DIRECTOR (2002 - 2016)_
+Enterprise Agile Coach driving transformation at scale, aligning technical delivery with executive vision.
+With 20+ years of experience, I specialize in Agile transformations, value stream management, Lean Portfolio Management, and scaled adoption of SAFe frameworks. I have coached executives, enabled Agile Release Trains, and led LACE offices to drive organizational agility in high-stakes, regulated environments. My background bridges technical depth (infrastructure modernization, cloud governance, enterprise risk mitigation) with human-centered leadership, enabling lasting cultural change. Certified SPC6, RTE6, PMP, and PMI-ACP, I bring both the methodology and executive presence to deliver enterprise-wide transformation.
 
-Life insurance association of 42,000 members with over $9 billion in life insurance coverage
-Experienced Senior IT & Agile Project Manager with established track record of innovative and complex problem solving. Proven record for being adept at building cohesive and collaborative teams. Leading the members through the formal stages of development. Engaging presenter skilled at understanding the audience's needs, providing valuable tools for success that drive immediate results.
+---
 
-* Value-driven IT manager with 14 years of experience as a project leader who interfaces with clients and company stakeholders to determine the most critical time-sensitive and urgent needs.
-* Designs strategic solutions & develops targeted deliverables designed improving workflow while executing quality assured performance.
-* Led enterprise-wide effort to encrypt 100% of all company data, data-at-rest along with data in transit, with advance firewall security and content filtering.
-* Spearheaded a continuation of operations and disaster recovery plan to minimize downtime and increase restore time to under 24 hours, capable of managing over 48 terabytes.
-* Established offsite backup using point-to-point connection to three alternate locations (Ashburn, VA, Chicago and San Jose).
-* Managed eSign project. Contracted and led eOriginal solution initiative to enable digital signature. Realizing over a 90% net increase in new online membership and insurance applications.
-* Arbitrated with corporate partner CIGNA, over $50 billion in assets, achieving highest HIPAA and PII compliance standards.
-* Prepares and presents (PowerPoint and Keynote) directly to WAEPA Board of Directors. Created Annual Board Meeting using Scrivener, OmniGraffle 6, & iBooks Author to publish 300 plus page package with intro video, table of contents and glossary in iBook, ePub, & interactive PDF formats.
-* Executed eWAEPA project. Converting a legacy flat-file back-office system into a modern, SQL, Data Warehouse and CRM program. Engineered creation of data dictionary and array reporting functions. 
-* Directed office move and IT systems build out (hardware, software and entire IT infrastructure) of new building construction in two yearlong, multimillion-dollar undertaking.
-* Led marketing campaign leveraging Washington Metro Rail billboards with TV ads. Wrote ad copy with QR code creation and integration.
-* Designed and developed EMC ApplicationXtender imaging system using SQL Server 2012, instituting a central database for confidential administration of 100% of all member records and new application management.
-* Enhanced corporate website by integrating applications into secure PDF format and adding online premium comparison calculator app with life insurance needs calculator app.
-* First Employee, in company’s seventy-year history, promoted to technical post, Systems Coordinator in 2002. Advancing again to IT Director, CIO, in 2004. 
+Key Transformation Impact
 
+* Enterprise Coaching & Leadership Alignment: Guided executives, business leaders, and engineering teams through scaled Agile transformations across finance, consulting, and federal agencies, impacting 10,000+ users.
+* Value Delivery Acceleration: Increased delivery throughput by up to 40% and boosted ART velocity by 28% through Kanban optimization, PI Planning, and Lean Portfolio alignment.
+* Agile at Scale: Facilitated 16+ Program Increments and multiple ART launches within SAFe at DHS, Freddie Mac, and the Federal Reserve Board.
+* Cultural & Organizational Agility: Merged Agile frameworks with change management and cultural adoption at BCG and CISA, ensuring sustainable transformation beyond process adoption.
+* Risk & Compliance: Balanced executive vision with compliance (HIPAA, GDPR, CCPA) and resilience requirements, aligning modernization with regulatory mandates.
 
-***
+---
 
-_Bisk Education (Tampa, FL)_
+Core Competencies
 
-_Professor, Agile and Scrum Project Management (2015 - 2016)_
+Agile & Transformation Leadership: Enterprise Coaching • Agile Transformation • Value Stream Management • PI Planning • Lean Portfolio Mgmt • LACE Enablement • Change Leadership • Organizational Agility • Transformation Roadmapping
+Delivery & Operations: Infrastructure Modernization • Data Center Operations • Cloud Governance • Disaster Recovery Planning • COOP Frameworks • Risk Mitigation • Compliance (HIPAA, GDPR, CCPA) • Executive Communication
+Tools & Methods: Azure DevOps • JIRA • Microsoft 365 • SQL Server • Networking & Security
+Certifications: SAFe SPC6 • SAFe RTE6 • PMP • PMI-ACP • CSP-SM • CSP-PO • CSP-D • CAL-E • CAL-O
+Clearance: Previously held DHS and Federal Reserve suitability (willing to re-activate/upgrade)
 
-Produces nationally acclaimed multimedia and web-based study programs and educational products
-* Presents and Prepares Online Video Lecture Series on Agile and Scrum Methodologies.
-* Lectured onsite at Bisk's owned 100,000-square-foot national headquarters situated on a 10-acre campus in Tampa, Florida Studio.
-* Produced Class Content with Lecture, Weekly, Module, and Course Objectives as well as Assessment Questions.
+---
 
-**Educational and Certifications:**
+Professional Experience
 
-JAMES MADISON UNIVERSITY (Harrisonburg, VA)
+Mark-Carroll.com, LLC – Centreville, VA
+CEO & Enterprise Agile Coach
+Jan 2024 – Present
 
-Bachelor of Liberal Arts (Class of 2002)
+* Directed enterprise-wide Office 365 migration with compliance-focused governance.
+* Enabled Agile delivery for IT and infra initiatives by launching and coaching a PMO in Scrum.
+* Developed COOP/DR framework ensuring system resilience across hybrid environments.
+* Established enterprise-wide data governance frameworks to meet evolving compliance landscapes.
 
-* PMI’s PMP (Project Management Professional #1525328)
-* PMI-ACP (PMI - Agile Certified Practitioner #1620736)
-* Scrum Alliance’s CSP (Certified Scrum Professional #000208757)
-* Scrum Alliance’s CSM (Certified Scrum Master #000208757)
-* Scrum Alliance’s CSPO (Certified Scrum Product Owner #000208757)
-* Scrum Alliance’s CSD (Certified Scrum Developer #000208757)
-* CompTIA’s Project+ (COMP001020450783)
+Federal Reserve Board (FRB) – Washington, DC
+LACE & Enterprise Agile Coach
+Aug 2022 – Dec 2023
 
-**Technologies:**
+* Boosted team velocity by 28% across 4 Agile Release Trains through optimized backlog and value delivery.
+* Facilitated Big Room PI Planning and Lean Portfolio Mgmt alignment across infrastructure & product.
+* Piloted LACE Kanban Replenishment Initiative streamlining infra/cloud ART throughput.
+* Delivered training in Azure DevOps, backlog refinement, and story pointing to scale Agile maturity.
 
-JIRA by Atlassian (with JIRA Agile, Confluence, & Bamboo), iBooks Author, OmniGraffle 6, Scrivener, WordPress,Evernote Business Expert, Aperture, Pixelmator, Final Cut Pro, Microsoft SQL Server, SharePoint, Active Directory, Exchange Server, Linux Administrator, OS X Server, Computer, Network, & VoIP Operations.
+Fortune Brands Home Security – Deerfield, IL
+Enterprise Agile Coach
+Apr 2022 – Aug 2022
 
-**Organizations:**
+* Increased delivery throughput by 40% via Kanban replenishment improvements.
+* Enabled \$1M+ in savings through value stream mapping and workflow optimization.
+* Aligned Agile strategy and roadmap across eCommerce and infrastructure delivery.
 
-PMI Washington, DC Chapter (Member August 2011 – Present) pmiwdc.org
-Scrum Alliance (Member August 2011 – Present) scrumalliance.org
+Boston Consulting Group (BCG) – Atlanta, GA
+Enterprise Agile Coach / Senior Agile Consultant
+Apr 2021 – Apr 2022
 
-**Additional Information:**
+* Delivered executive coaching and Agile implementation across hybrid work, sustainability, and security initiatives.
+* Merged Agile frameworks with cultural transformation programs for global deployments.
+* Improved adoption rates across distributed teams, increasing delivery predictability by 15%.
 
-Founded and performs in The Lodge, DC improv troupe I established in 2006, thelodgeimprov.com, Washington Improv Theatre teacher
+Freddie Mac – McLean, VA
+Lean + Agile Practitioner / Agile Coach
+Oct 2020 – Apr 2021
+
+* Spearheaded Agile Release Train implementation for sustainability-focused engineering.
+* Improved delivery resilience through metric-based retros and team assessments.
+
+CISA (Department of Homeland Security) – Arlington, VA
+Transformation Lead / Senior Agile Coach
+Oct 2016 – Oct 2020
+
+* Led 16+ Program Increments (PIs) and ARTs within SAFe, modernizing hybrid infrastructure & applications.
+* Developed enterprise-wide Agile metrics framework to improve visibility and portfolio-level decision making.
+
+WAEPA – Falls Church, VA
+IT Director
+Apr 2002 – Feb 2016
+
+* Directed multimillion-dollar enterprise modernization projects, including network backbone upgrades, full data center builds, and phased relocations.
+* Engineered centralized SQL-based content management system for confidential records.
+* Implemented enterprise-wide encryption, firewall protection, and advanced content filtering.
+* Delivered board-level briefings translating infrastructure complexity into executive strategy.
+
+---
+
+Education & Certifications
+
+James Madison University – B.A., Liberal Arts & Sciences
+Certifications: SAFe SPC6 • SAFe RTE6 • PMP • PMI-ACP • CSP-SM • CSP-PO • CSP-D • CAL-E • CAL-O
+Clearance: Previously held DHS and Federal Reserve suitability (willing to re-activate/upgrade)
+
+---
+
+Community & Collaboration
+
+Founder & Director – The Lodge Improv (2006–2020)
+Performed and produced long-form comedy festivals across the U.S., leading a collaborative troupe that thrived on adaptability, teamwork, and innovation.
